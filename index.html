@@ -1,0 +1,141 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your daily activities</p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Add Task Section -->
+        <section>
+            <h2>Add New Task</h2>
+
+            <form>
+                <input type="text" placeholder="Enter task title">
+
+                <input type="date">
+
+                <select>
+                    <option value="">Select Priority</option>
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <!-- Task List Section -->
+        <section>
+            <h2>My Tasks</h2>
+
+            <!-- Filters -->
+            <nav class="filters" aria-label="Task filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </nav>
+
+            <!-- Tasks -->
+            <ul class="task-list">
+
+                <li>
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <strong>Complete assignment</strong>
+                        <p>
+                            <span class="priority high">High</span>
+                            Due: 28 Dec 2026
+                        </p>
+                    </div>
+                    <div class="task-actions">
+                        <button type="button" class="edit">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <strong>Buy groceries</strong>
+                        <p>
+                            <span class="priority medium">Medium</span>
+                            Due: 29 Dec 2026
+                        </p>
+                    </div>
+                    <div class="task-actions">
+                        <button type="button" class="edit">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <div class="task-details completed">
+                        <strong>Morning exercise</strong>
+                        <p>
+                            <span class="priority low">Low</span>
+                            Due: 28 Dec 2026
+                        </p>
+                    </div>
+                    <div class="task-actions">
+                        <button type="button" class="edit">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <strong>Read a book</strong>
+                        <p>
+                            <span class="priority low">Low</span>
+                            Due: 30 Dec 2026
+                        </p>
+                    </div>
+                    <div class="task-actions">
+                        <button type="button" class="edit">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <div class="task-details">
+                        <strong>Prepare project presentation</strong>
+                        <p>
+                            <span class="priority high">High</span>
+                            Due: 31 Dec 2026
+                        </p>
+                    </div>
+                    <div class="task-actions">
+                        <button type="button" class="edit">Edit</button>
+                        <button type="button" class="delete">Delete</button>
+                    </div>
+                </li>
+
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Daily Tasks</p>
+    </footer>
+
+</body>
+</html>
